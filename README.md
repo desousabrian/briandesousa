@@ -1,4 +1,4 @@
-# Brian DeSousa — Portfolio
+# Brian Sousa — Portfolio
 
 A single-page portfolio for a data analyst / creative developer. Built with
 [Astro](https://astro.build) + Tailwind v4. Mostly-monochrome editorial design
